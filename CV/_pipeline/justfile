@@ -1,6 +1,6 @@
-# CV pipeline: ../_data/*.yaml -> Pollen (cv.qmd.pp) -> cv.qmd -> Quarto -> PDF and DOCX
+# CV pipeline: data YAML + profile YAML -> Pollen -> cv.qmd -> Quarto -> PDF and DOCX
 
-default: build
+default: all
 
 # one-time: install the Pollen and YAML Racket packages
 setup:
@@ -10,19 +10,30 @@ setup:
 orcid:
     racket import-orcid.rkt
 
-# run Pollen only; the cache is reset because it does not track the YAML files
-markdown:
+# run Pollen only; the cache is reset because it tracks neither YAML nor env vars
+markdown profile="academia" theme="":
     raco pollen reset . >/dev/null
-    raco pollen render cv.qmd.pp
+    CV_PROFILE={{profile}} CV_THEME={{theme}} raco pollen render cv.qmd.pp
 
-pdf: markdown
-    quarto render cv.qmd --to typst
+# PDF and DOCX for one profile, optionally with another theme
+build profile="academia" theme="": (markdown profile theme)
+    quarto render cv.qmd --to typst --output cv-{{profile}}{{ if theme == "" { "" } else { "-" + theme } }}.pdf
+    quarto render cv.qmd --to docx --output cv-{{profile}}{{ if theme == "" { "" } else { "-" + theme } }}.docx
 
-docx: markdown
-    quarto render cv.qmd --to docx
+# every theme against both profiles, PDF only, for comparing designs
+gallery:
+    for p in industry-1p academia; do for f in themes/*.typ; do t=$(basename $f .typ); just markdown $p $t >/dev/null && quarto render cv.qmd --to typst --output gallery-$p-$t.pdf --quiet; done; done
 
-build: markdown
-    quarto render cv.qmd
+all:
+    just build industry-1p
+    just build academia
+    just build academia classic
+    just build extended
+
+# the 1, 2 and 3 page variants (PDF), with their page counts
+lengths theme="":
+    for p in industry-1p industry-2p industry-3p academia-1p academia-2p academia-3p extended; do just markdown $p {{theme}} >/dev/null && quarto render cv.qmd --to typst --output len-$p{{ if theme == "" { "" } else { "-" + theme } }}.pdf --quiet; done
+    python3 lengths.py out/len-*.pdf
 
 clean:
-    rm -rf cv.qmd out compiled .quarto
+    rm -rf cv.qmd out compiled profiles/compiled assets .quarto

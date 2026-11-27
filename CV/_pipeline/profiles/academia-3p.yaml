@@ -1,0 +1,24 @@
+# Academic, 3 pages: every publication with short author lists.
+tags: [academia]
+theme: boxed
+subtitle: "Academic Curriculum Vitae"
+links: [website, orcid, github, linkedin]
+layout:
+  - columns:
+      widths: [1, 1]
+      left:
+        - section: education
+        - section: grants
+        - section: skills
+        - section: languages
+      right:
+        - section: experience
+          exclude: [sabbatical, peoplemetrix]
+          max_highlights: 2
+          detailed: 4
+  # outputs grouped by the research they came from (cv.yaml research_contexts)
+  - section: research
+    max_authors: 1
+    short_links: true
+    brief: true
+  - section: service

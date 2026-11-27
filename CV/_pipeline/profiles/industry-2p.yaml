@@ -1,0 +1,41 @@
+# Industry, 2 pages: all roles since 2015 with every highlight.
+tags: [industry]
+theme: altacv
+subtitle: "Bioinformatics, data and workflow engineering"
+links: [website, github, linkedin]
+emails: ["abhi18av@outlook.com"]
+layout:
+  - columns:
+      widths: [68, 32]
+      left:
+        - section: summary
+        - section: experience
+          exclude: [sabbatical]
+          detailed: 9
+          tech: true
+        - section: service
+        - section: collaborations
+        - section: presentations
+        - section: other_outputs
+          title: "Talks, posters and software"
+          limit: 5
+        - section: publications
+          title: "Platform preprints"
+          statuses: [preprint]
+          include: [abc-cluster-preprint, nf-nomad-preprint]
+          max_authors: 3
+          short_links: true
+      right:
+        - section: skills
+          groups: [current, historical]
+        - section: education
+        - section: certifications
+          limit: 3
+        - section: languages
+        - section: publications
+          title: "Selected publications"
+          include: [mtbseq-nf, choleraseq, xdr-para, magma-2023, target-methylseq-qc-2025]
+          max_authors: 3
+          short_links: true
+        - section: grants
+          limit: 4

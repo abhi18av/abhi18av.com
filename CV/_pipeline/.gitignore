@@ -6,3 +6,5 @@ compiled/
 
 /.quarto/
 **/*.quarto_ipynb
+profiles/compiled/
+assets/

@@ -17,6 +17,7 @@ meta:
 
 person:
   name: "Abhinav Sharma"
+  citation_name: "Sharma A"
   nationality: "Indian"
   emails:
     - "abhinavsharma@sun.ac.za"
@@ -74,12 +75,15 @@ education:
 
 experience:
   - id: genpath
-    organisation: "GENPATH Africa consortium"
-    roles: ["Bioinformatician"]
-    start: "2024"
+    organisation: "Stellenbosch University (GENPATH Africa consortium)"
+    roles: ["Bioinformatician (Programmer)"]
+    location: "Remote"
+    start: "2024-08"
     end: "present"
     highlights:
       - "Bioinformatic analysis, pipeline and SOP implementation, data management."
+      - "Analysis of omics and lung X-ray data for GENPATH research groups."
+      - "Reproducible methods for clinical studies such as AERIAL."
       - "Training development in computer science and bioinformatics."
   - id: cnpq
     organisation: "National Council for Scientific and Technological Development (CNPq), Brazil"
@@ -90,16 +94,6 @@ experience:
     highlights:
       - "Bioinformatic analysis, pipeline and SOP implementation, data management."
       - "Training development in computer science and bioinformatics."
-  - id: sun-programmer
-    organisation: "Stellenbosch University"
-    roles: ["Programmer"]
-    location: "Remote"
-    start: "2024-08"
-    end: "present"
-    highlights:
-      - "Analysis of omics and lung X-ray data for GENPATH research groups."
-      - "Reproducible methods for clinical studies such as AERIAL."
-      - "Nextflow and nf-core practice on the Setonix HPC cluster and Google academic cloud credits."
   - id: torch
     organisation: "TORCH Consortium"
     roles: ["Software Development (Nextflow pipeline)"]
@@ -257,7 +251,7 @@ collaboration_network:
   - country: "United Kingdom"
     partners: ["LSHTM (Jody Phelan)"]
 
-# status: published | preprint | accepted | under_review | in_preparation | mentored
+# status: published | book | preprint | accepted | under_review | in_preparation | mentored
 # Checked 2026-11-27 against ORCID, Crossref and DataCite. in_preparation items
 # are still as of the October 2024 CVs. mentored entries are not rendered.
 publications:
@@ -472,6 +466,27 @@ publications:
     venue: "Tuberculosis 113:125-129"
     doi: "10.1016/j.tube.2018.09.011"
     pmid: "30514494"
+  - id: tb-bioinformatics-book-2025
+    status: book
+    year: "2025"
+    title: "Introdução a computadores e bioinformática aplicada à genômica da tuberculose"
+    authors: "Conceição EC, Sharma A, Marcon DJ, Ribeiro LR, dos Santos DKC, de Jesus HNR, Freitas LEdO, Lima KVB"
+    venue: "Zenodo"
+    doi: "10.5281/zenodo.15526255"
+  - id: abc-cluster-preprint
+    status: preprint
+    year: "2026"
+    title: "ABC-cluster: African Bioinformatics Computing Cluster, a domain-specific platform for research computing in low-resource settings"
+    authors: "Sharma A, Aguilera J, van der Spuy G"
+    venue: "Zenodo"
+    doi: "10.5281/zenodo.23641270"
+  - id: nf-nomad-preprint
+    status: preprint
+    year: "2026"
+    title: "nf-nomad: A Nextflow Executor Plugin for HashiCorp Nomad Enabling Routine Bioinformatics on Heterogeneous Infrastructure"
+    authors: "Sharma A, Aguilera J, De Smet M, Haezebrouck J, Sante T, van der Spuy G"
+    venue: "Zenodo"
+    doi: "10.5281/zenodo.19217564"
   - id: gut-microbiome-t2dm
     status: preprint
     year: "2026"
@@ -499,6 +514,108 @@ publications:
     venue: "Communications in Computer and Information Science (Springer), 195-207"
     doi: "10.1007/978-981-10-8527-7_18"
     notes: "Mentored the work; not a listed author per Crossref, so not rendered."
+
+# Software and datasets with a DOI that are not on ORCID.
+works:
+  - {id: vinotype, type: "dataset", year: "2026", title: "Benchmarking Vinotype: A Nextflow pipeline for large-scale identification of candidate functional variants in heterozygous grapevine genomes", doi: "10.5281/zenodo.23316577"}
+  - {id: everest-nf, type: "software", year: "2025", title: "EVEREST-nf", doi: "10.5281/zenodo.15009962"}
+  - {id: resistotyper-runner, type: "software", year: "2026", title: "mtb-resistotyper-ml: a runner for versioned M. tuberculosis resistance models", doi: "10.5281/zenodo.22705981"}
+  - {id: resistotyper-models, type: "dataset", year: "2026", title: "mtb-resistotyper-ml-models: trained per-drug M. tuberculosis resistance models", doi: "10.5281/zenodo.22705882"}
+  - {id: cryptic-duckdb, type: "dataset", year: "2026", title: "Combined Cryptic Consortium DuckDB Database", doi: "10.5281/zenodo.19947647"}
+  - {id: biotools-audit, type: "software", year: "2026", title: "The state of M. tuberculosis tooling in bio.tools: a registry audit", doi: "10.5281/zenodo.21759744"}
+
+# Which piece of research each output came from. `outputs` takes ids from
+# publications and works; `orcid` takes put_code values from orcid.yaml.
+# All attributions confirmed by Abhinav on 2026-11-27. Move an id to another
+# context to change it.
+research_contexts:
+  - id: phd
+    group: degree
+    title: "Doctoral research, Stellenbosch University"
+    start: "2023-02"
+    end: "present"
+    summary: "Next-generation machine-learning tools for public health surveillance and personalised treatment of individuals with tuberculosis."
+    outputs:
+      - mtbseq-nf
+      - mgit-wgs-review-2025
+      - abc-cluster-preprint
+      - nf-nomad-preprint
+      - resistotyper-runner
+      - resistotyper-models
+      - cryptic-duckdb
+      - biotools-audit
+    orcid: [172825961, 172825727, 172826749, 142059504]
+  - id: msc
+    group: degree
+    title: "Master's research, Liverpool John Moores University"
+    start: "2020-03"
+    end: "2021-02"
+    summary: "Machine learning applied to drug resistance prediction for Mycobacterium tuberculosis using WGS data."
+    outputs:
+      - ml-review-2022
+  - id: genpath-research
+    group: consortium
+    title: "GENPATH Africa"
+    start: "2024-08"
+    end: "present"
+    outputs:
+      - tb-bioinformatics-book-2025
+  - id: reviget
+    group: consortium
+    title: "REVIGET and GEMIBRA, Brazil"
+    start: "2024"
+    end: "present"
+    outputs:
+      - capacity-ten-rules-2026
+      - reviget-protocol-2025
+      - xdr-para
+      - gemibra-platform
+    orcid: [172826259, 172771388]
+  - id: torch-research
+    group: consortium
+    title: "TORCH consortium"
+    start: "2022"
+    end: "2024"
+    summary: "MAGMA pipeline development and maintenance."
+    outputs:
+      - magma-2023
+    orcid: [138167374, 127435583]
+  - id: tki-research
+    group: consortium
+    title: "Telethon Kids Institute"
+    start: "2023-03"
+    end: "2024-07"
+    outputs:
+      - target-methylseq-qc-2025
+      - ten-simple-rules
+      - amniotic-methylome-2025
+      - combat-cf-par1
+      - pseudomonas-phages
+      - everest-nf
+    orcid: [183879774]
+  - id: independent
+    group: independent
+    title: "Independent research and collaborations"
+    outputs:
+      - venezuelense-2026
+      - vinotype
+      - plasmodium-workflows-2026
+      - mac-discordance-2026
+      - legionella-2026
+      - false-bay-2026
+      - choleraseq
+      - limpopo-capacity-2025
+      - cholera-malawi-2025
+      - gut-microbiome-t2dm
+      - amazon-mdr-2024
+      - terrae-2024
+      - cas-lineage3-2023
+      - alcaligenes-2021
+      - brazil-molepi-2021
+      - africanum-2020
+      - lineage1-dst-2021
+      - belem-households-2018
+    orcid: [127435621, 100882807]
 
 presentations:
   - title: "A Pilot Study for Phylogenetic Assessment of Mycobacterium bovis from Marajó Island, Brazil, based on Whole Genome Sequencing"
@@ -603,10 +720,10 @@ open_questions:
   - "B.Tech field: Information Technology (most) vs Computer Science (2023 and 2024 docx)."
   - "One June 2024 slide deck gives the B.Tech as Federal University of Pará; treated as an error."
   - "MSc end: 2021-02 used; one version says November 2020, another has a 'March 2020 - February 2020' typo."
-  - "The Stellenbosch 'Programmer' entry (Aug 2024) reuses the Telethon Kids text verbatim; confirm the description and how it relates to the GENPATH entry."
+  - "GENPATH is employment through Stellenbosch University (confirmed 2026-11-27), merged into one entry. Start 2024-08 is the Stellenbosch date; GENPATH sources only said 2024."
   - "BioSharp: three different titles and an end date given as 2023 or open; confirm which is current."
   - "SAMRC bursary years: 2023 vs '2023, 2024'. Oracle credits: 2023-2025 vs 2023-2026 (later used)."
-  - "posts/_metadata.yml carries a different ORCID iD (0000-0002-7445-6620), probably template residue."
+  - "posts/_metadata.yml carries ORCID iD 0000-0002-7445-6620, which DataCite shows belongs to Emilyn Conceição, not the site owner."
   - "Telethon Kids: ORCID has 'Research Fellow (Honorary Position)', 2023-03 to 2023-12; this file has 'Senior Data Scientist', 2023-03 to 2024-07."
   - "Devnagri start: ORCID 2017-08 (overlaps Fourtek) vs 2018-01 here."
   - "BioSharp end: ORCID 2023-01 vs '2023' here."
