@@ -9,7 +9,7 @@
 <link>https://abhi18av.com/posts/</link>
 <atom:link href="https://abhi18av.com/posts/index.xml" rel="self" type="application/rss+xml"/>
 <description>Abhinav Sharma is a data scientist working at the intersection of genomics, machine learning and public health.</description>
-<generator>quarto-1.9.37</generator>
+<generator>quarto-1.11.9</generator>
 <lastBuildDate>Sun, 07 Jan 2024 00:00:00 GMT</lastBuildDate>
 <item>
   <title>🇬🇧 Hey You, Reader!</title>
@@ -96,14 +96,14 @@ I only use words to compose my silences.</p>
 </section>
 </div>
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@misc{costa_conceição2024,
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@misc{costa_conceição2024,
   author = {{Emilyn Costa Conceição} and Costa, Emilyn},
   title = {🇬🇧 {Hey} {You,} {Reader!}},
   date = {2024-01-07},
   url = {https://abhi18av.com/posts/001-hello-world/index.en.html},
   langid = {en-GB}
 }
-</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-costa_conceição2024" class="csl-entry quarto-appendix-citeas">
+</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-costa_conceição2024" class="csl-entry quarto-appendix-citeas">
 Emilyn Costa Conceição, and Emilyn Costa. 2024. <span>“🇬🇧 Hey You,
 Reader!”</span> Preprint, January 7. <a href="https://abhi18av.com/posts/001-hello-world/index.en.html">https://abhi18av.com/posts/001-hello-world/index.en.html</a>.
 </div></div></section></div> ]]></description>
