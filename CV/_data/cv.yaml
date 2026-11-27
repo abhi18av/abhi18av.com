@@ -257,17 +257,168 @@ collaboration_network:
   - country: "United Kingdom"
     partners: ["LSHTM (Jody Phelan)"]
 
-# status: published | accepted | under_review | in_preparation
-# Statuses are as of the October 2024 CVs.
+# status: published | preprint | accepted | under_review | in_preparation | mentored
+# Checked 2026-11-27 against ORCID, Crossref and DataCite. in_preparation items
+# are still as of the October 2024 CVs. mentored entries are not rendered.
 publications:
+  - id: capacity-ten-rules-2026
+    status: published
+    year: "2026"
+    title: "Ten simple rules to build genomics capacity for routine laboratory practice in the Global South"
+    authors: "Conceição EC, Sharma A, Marcon DJ, Ribeiro LR, dos Santos DKC, Freitas LEdO, Souza AB, de Jesus HNR, Lourenço MCdS, Andrade VdGD, de Oliveira MAA, Ramos TCA, Mesquita Cavalcante ÍJ, de Melo ALeS, Ismail N, de Oliveira T, Warren RM, Ferreira AA, Bessa TCB, Frota CC, Suffys PN, Lima KVB, REVIGET Consortium"
+    venue: "PLOS Computational Biology 22(10):e1014863"
+    doi: "10.1371/journal.pcbi.1014863"
+  - id: plasmodium-workflows-2026
+    status: published
+    year: "2026"
+    title: "Workflow management systems and reproducible pipelines for Plasmodium falciparum genomic surveillance: tools, design principles and infrastructure challenges"
+    authors: "Igiraneza C, de Castro Silva D, Zemzem F, Musopole HT, Sharma A, Ndoli JM, Wilkinson E, Van der Auwera G, da Câmara Ribeiro-Dantas M, Mutesa L, Menard D"
+    venue: "Malaria Journal 25(1):428"
+    doi: "10.1186/s12936-026-06123-4"
+  - id: mac-discordance-2026
+    status: published
+    year: "2026"
+    title: "Diagnostic Discordance During MDR-TB Treatment: Retrospective Identification of Mycobacterium avium Complex-Associated Nontuberculous Mycobacterium by Whole-Genome Sequencing"
+    authors: "Rukasha I, Kaapu KG, Nemaguvhuni NF, Wells-Hunter F, Sharma A, Phelan JE, Kolobe MJ, Lekalakala-Mokaba MR, Warren RM, Costa Conceição E"
+    venue: "Microorganisms 14(7):1596"
+    doi: "10.3390/microorganisms14071596"
+  - id: legionella-2026
+    status: published
+    year: "2026"
+    title: "Draft genome sequence of Legionella pneumophila strains isolated from engineered water systems in Brazil"
+    authors: "de Melo Ferrari DD, Machado E, Conceição EC, Sharma A, Lima S, Lima KVB, Teixeira RLdF, Magdinier Gomes H, Suffys P"
+    venue: "Microbiology Resource Announcements 15(5):e01332-25"
+    doi: "10.1128/mra.01332-25"
+  - id: venezuelense-2026
+    status: published
+    year: "2026"
+    title: "Description and complete genome sequence of Mycobacterium venezuelense sp. nov., a rapidly growing species recovered from a soft tissue infection"
+    authors: "Palacios YYP, Barreto LBPF, Sisco MC, Conceição EC, Sharma A, das Chagas de Sousa F, da Silva Lourenço Carvalho G, Barbosa de Lira DA, Moreira de Sousa Melo B, Pérez-Alfonzo R, Ortega Diaz JE, Claro Almea FE, Silva D, Machado E, Vasconcellos SEG, Suffys P, Cristina da Silva Lourenço M, de Waard JH"
+    venue: "Frontiers in Microbiology 17:1780266"
+    doi: "10.3389/fmicb.2026.1780266"
+  - id: false-bay-2026
+    status: published
+    year: "2026"
+    title: "Antimycobacterial activity of intertidal sediment-derived bacteria from False Bay, South Africa"
+    authors: "Thagulisi F, Baatjies L, Sharma A, Ngom JT, Nyambo K, Jooste T, Tapfuma KI, Mavumengwana V"
+    venue: "Frontiers in Microbiology 16:1745248"
+    doi: "10.3389/fmicb.2025.1745248"
+  - id: choleraseq
+    status: published
+    year: "2025"
+    title: "CholeraSeq: a comprehensive genomic pipeline for cholera surveillance and near real-time outbreak investigation"
+    authors: "Tagliamonte MS, Sharma A, Riva A, Moir M, Salemi M, Baxter C, de Oliveira T, Mavian CN, Wilkinson E"
+    venue: "Bioinformatics 42(1):btaf665"
+    doi: "10.1093/bioinformatics/btaf665"
+  - id: mtbseq-nf
+    status: published
+    year: "2025"
+    title: "MTBseq-nf: Enabling Scalable Tuberculosis Genomics “Big Data” Analysis Through a User-Friendly Nextflow Wrapper for MTBseq Pipeline"
+    authors: "Sharma A, Marcon DJ, Loubser J, Lima KVB, van der Spuy G, Conceição EC"
+    venue: "Microorganisms 13(12):2685"
+    doi: "10.3390/microorganisms13122685"
+    role: "first author"
+    preprint_doi: "10.1101/2025.04.17.649337"
+  - id: mgit-wgs-review-2025
+    status: published
+    year: "2025"
+    title: "Mycobacterium tuberculosis cultured in MGIT media for whole-genome sequencing application: a systematic literature review and meta-analysis"
+    authors: "Conceição EC, Wells F, Sharma A, Haffejee M, Mann B, Ngom JT, Omar S, Loubser J, Fuertes MdD, Rennie V, Dippenaar A, Heupink T, de Oliveira T, Van der Spuy G, Van Rie A, Warren RM"
+    venue: "Microbial Genomics 11(11)"
+    doi: "10.1099/mgen.0.001565"
+  - id: reviget-protocol-2025
+    status: published
+    year: "2025"
+    title: "Consolidation of a genomic epidemiological surveillance network for tuberculosis (REVIGET) in northern and northeastern Brazil: a study protocol"
+    authors: "Conceição EC, Lima KVB, Frota CC, Bessa TCB, Ferreira AA, Sharma A, Marcon DJ, Ribeiro LR, Souza AB, dos Santos DKC, Alberio CAA, Guimarães RJdPSe, Furlaneto IP, Freitas LEdO, Amador EO, de Jesus HNR, Barreto LBPF, Lourenço MCS, de Oliveira T, Warren RM, REVIGET Consortium"
+    venue: "Frontiers in Public Health 13:1668926"
+    doi: "10.3389/fpubh.2025.1668926"
+    preprint_doi: "10.1101/2025.05.29.25328602"
+  - id: limpopo-capacity-2025
+    status: published
+    year: "2025"
+    title: "Empowering tuberculosis genomic surveillance in Limpopo, South Africa through capacity building"
+    authors: "Makondo VT, Kaapu KG, Wells F, Sharma A, Lekalakala-Mokaba MR, Warren R, Conceição EC, Rukasha I"
+    venue: "Frontiers in Public Health 13:1567382"
+    doi: "10.3389/fpubh.2025.1567382"
+  - id: ten-simple-rules
+    status: published
+    year: "2025"
+    title: "Advancing bioinformatics capacity through Nextflow and nf-core: lessons from an early-to mid-career researchers–focused program at The Kids Research Institute Australia"
+    authors: "Agudelo-Romero P, Conradie T, Caparros-Martin JA, Martino DJ, Kicic A, Stick SM, Hakkaart C, Sharma A, the Theme Collaboration Group"
+    venue: "Frontiers in Bioinformatics 5:1610015"
+    doi: "10.3389/fbinf.2025.1610015"
+  - id: cholera-malawi-2025
+    status: published
+    year: "2025"
+    title: "Genomic Surveillance of Climate-Amplified Cholera Outbreak, Malawi, 2022–2023"
+    authors: "Chabuka L, Choga WT, Mavian CN, Moir M, Morgenstern C, Tegaly H, Sharma A, Wilkinson E, Naidoo Y, Inward R, Bhatt S, WilliamWint GR, Khan K, Bogoch II, Kraemer MUG, Lourenço J, Baxter C, Tagliamonte M, Salemi M, Lessells RJ, Mitambo C, Chitatanga R, Bitilinyu-Bango J, Chiwaula M, Chavula Y, Bukhu M, Manda H, Chitenje M, Malolo I, Mwanyongo A, Mvula B, Nyenje M, de Oliveira T, Kagoli M"
+    venue: "Emerging Infectious Diseases 31(6)"
+    doi: "10.3201/eid3106.240930"
+  - id: target-methylseq-qc-2025
+    status: published
+    year: "2025"
+    title: "target-methylseq-qc: a lightweight pipeline for collecting metrics from targeted sequence mapping files."
+    authors: "Sharma A, Conradie T, Martino D, Stick S, Agudelo-Romero P"
+    venue: "Journal of Open Source Software 10(109):7608"
+    doi: "10.21105/joss.07608"
+    role: "first author"
+  - id: xdr-para
+    status: published
+    year: "2025"
+    title: "Comprehensive genomic surveillance reveals transmission profiles of extensively drug-resistant tuberculosis cases in Pará, Brazil"
+    authors: "Marcon DJ*, Sharma A*, Souza AB, Barros RB, Andrade VdGD, Guimarães RJdPS, Lima LNG, Monteiro LHMT, Quaresma AJPG, Ribeiro LR, Suffys PN, Warren RM, Alberio CAA, Lima KVB, Conceição EC"
+    venue: "Frontiers in Microbiology 15:1514862"
+    doi: "10.3389/fmicb.2024.1514862"
+    role: "joint first author"
+    equal_contribution: true
+  - id: pseudomonas-phages
+    status: published
+    year: "2025"
+    title: "Virome assembly reveals draft genomes of native Pseudomonas phages isolated from a paediatric bronchoalveolar lavage sample"
+    authors: "Agudelo-Romero P, Caparros-Martin JA, Sharma A, Saladié M, Sly PD, Stick SM, O'Gara F, COMBAT study group"
+    venue: "Microbiology Resource Announcements 14(2):e01030-24"
+    doi: "10.1128/mra.01030-24"
+  - id: combat-cf-par1
+    status: published
+    year: "2024"
+    title: "A near-complete genome of the uncultured Staphylococcus aureus phage COMBAT-CF_PAR1 isolated from the lungs of an infant with cystic fibrosis"
+    authors: "Agudelo-Romero P, Caparros-Martin JA, Sharma A, Saladié M, Sly PD, Stick SM, O´Gara F, COMBAT study group"
+    venue: "Microbiology Resource Announcements 13(12):e01047-24"
+    doi: "10.1128/mra.01047-24"
+  - id: amazon-mdr-2024
+    status: published
+    year: "2024"
+    title: "A Genome-Focused Investigation Reveals the Emergence of a Mycobacterium tuberculosis Strain Related to Multidrug-Resistant Tuberculosis in the Amazon Region of Brazil"
+    authors: "Conceição EC, Loubser J, Guimarães AEdS, Sharma A, Rutaihwa LK, Dippenaar A, Salvato RS, de Paula Souza e Guimarães RJ, da Silva Lourenço MC, Barros WA, Cardoso NC, Warren RM, Gagneux S, Grinsztejn BGJ, Suffys PN, Lima KVB"
+    venue: "Microorganisms 12(9):1817"
+    doi: "10.3390/microorganisms12091817"
+  - id: terrae-2024
+    status: published
+    year: "2024"
+    title: "Description of new species of Mycobacterium terrae complex isolated from sewage at the São Paulo zoological park foundation in Brazil"
+    authors: "Romagnoli CL, Conceição EC, Machado E, Barreto LBPF, Sharma A, Silva NM, Marques LE, Juliano MA, da Silva Lourenço MC, Digiampietri LA, Suffys PN, Leão SC, Viana-Niero C"
+    venue: "Frontiers in Microbiology 15:1335985"
+    doi: "10.3389/fmicb.2024.1335985"
+    correction_doi: "10.3389/fmicb.2026.1881582"
   - id: magma-2023
     status: published
     year: "2023"
     title: "The MAGMA pipeline for comprehensive genomic analyses of clinical Mycobacterium tuberculosis samples"
-    authors_short: "Heupink T*, Verboven L*, Sharma A* et al."
     role: "joint first author"
-    venue: "PLOS Computational Biology"
+    authors: "Heupink TH*, Verboven L*, Sharma A*, Rennie V, de Diego Fuertes M, Warren RM, Van Rie A"
+    venue: "PLOS Computational Biology 19(11):e1011648"
     doi: "10.1371/journal.pcbi.1011648"
+    equal_contribution: true
+  - id: cas-lineage3-2023
+    status: published
+    year: "2023"
+    title: "Genomic Diversity of the Rarely Observed Genotype of the Mycobacterium tuberculosis Central Asian (CAS) Lineage 3 from North Brazil"
+    authors: "Conceição EC, da Conceição ML, Marcon DJ, Loubser J, Andrade GL, Silva SPD, Cruz ACR, Sharma A, Suffys P, Lima KVB"
+    venue: "Microorganisms 11(1):132"
+    doi: "10.3390/microorganisms11010132"
+    pmid: "36677424"
+    pmcid: "PMC9862801"
   - id: ml-review-2022
     status: published
     year: "2022"
@@ -278,28 +429,6 @@ publications:
     doi: "10.1016/j.bjid.2022.102332"
     pmid: "35176257"
     pmcid: "PMC9387475"
-  - id: amazon-mdr-2024
-    status: published
-    year: "2024"
-    title: "A Genome-Focused Investigation Reveals the Emergence of a Mycobacterium tuberculosis Strain Related to Multidrug-Resistant Tuberculosis in the Amazon Region of Brazil"
-    venue: "Microorganisms"
-    doi: "10.3390/microorganisms12091817"
-  - id: terrae-2024
-    status: published
-    year: "2024"
-    title: "Description of new species of Mycobacterium terrae complex isolated from sewage at the São Paulo zoological park foundation in Brazil"
-    authors_short: "Romagnoli CP et al."
-    venue: "Frontiers in Microbiology"
-    doi: "10.3389/fmicb.2024.1335985"
-  - id: cas-lineage3-2023
-    status: published
-    year: "2023"
-    title: "Genomic Diversity of the Rarely Observed Genotype of the Mycobacterium tuberculosis Central Asian (CAS) Lineage 3 from North Brazil"
-    authors: "Conceição EC, da Conceição ML, Marcon DJ, Loubser J, Andrade GL, Silva SPD, Cruz ACR, Sharma A, Suffys P, Lima KVB"
-    venue: "Microorganisms 11(1):132"
-    doi: "10.3390/microorganisms11010132"
-    pmid: "36677424"
-    pmcid: "PMC9862801"
   - id: alcaligenes-2021
     status: published
     year: "2021"
@@ -318,15 +447,6 @@ publications:
     doi: "10.1590/0074-02760200517"
     pmid: "33729319"
     pmcid: "PMC7976556"
-  - id: lineage1-dst-2021
-    status: published
-    year: "2021"
-    title: "Evaluation of drug susceptibility profile of Mycobacterium tuberculosis Lineage 1 from Brazil based on whole genome sequencing and phenotypic methods"
-    authors: "Guimarães AEDS, Sharma A, Furlaneto IP, Rutaihwa L, Cardoso JF, da Conceição ML, Spinassé LB, Machado E, Lopes ML, Duarte RS, Gagneux S, Suffys PN, Lima KVB, Conceição EC"
-    venue: "Memórias do Instituto Oswaldo Cruz 115:e200520"
-    doi: "10.1590/0074-02760200520"
-    pmid: "33533871"
-    pmcid: "PMC7849176"
   - id: africanum-2020
     status: published
     year: "2020"
@@ -335,6 +455,15 @@ publications:
     venue: "Infection, Genetics and Evolution 85:104550"
     doi: "10.1016/j.meegid.2020.104550"
     pmid: "32920193"
+  - id: lineage1-dst-2021
+    status: published
+    year: "2020"
+    title: "Evaluation of drug susceptibility profile of Mycobacterium tuberculosis Lineage 1 from Brazil based on whole genome sequencing and phenotypic methods"
+    authors: "Guimarães AEDS, Sharma A, Furlaneto IP, Rutaihwa L, Cardoso JF, da Conceição ML, Spinassé LB, Machado E, Lopes ML, Duarte RS, Gagneux S, Suffys PN, Lima KVB, Conceição EC"
+    venue: "Memórias do Instituto Oswaldo Cruz 115:e200520"
+    doi: "10.1590/0074-02760200520"
+    pmid: "33533871"
+    pmcid: "PMC7849176"
   - id: belem-households-2018
     status: published
     year: "2018"
@@ -343,52 +472,33 @@ publications:
     venue: "Tuberculosis 113:125-129"
     doi: "10.1016/j.tube.2018.09.011"
     pmid: "30514494"
-  - id: delhi-smog-2018
-    status: published
-    year: "2018"
-    title: "An Analytical Study to Find the Major Factors Behind the Great Smog of Delhi, 2016: Using Fundamental Data Sciences"
-    venue: "Springer"
-    notes: "Mentored two undergraduates; listed only in CVs up to 2022. Authorship to confirm."
-  - id: combat-cf-par1
-    status: accepted
-    title: "A Near-complete Genome of the Uncultured Staphylococcus aureus Phage COMBAT-CF_PAR1, Isolated from the Lungs of an Infant with Cystic Fibrosis"
-  - id: xdr-para
-    status: under_review
-    title: "Genomic surveillance reveals transmission profiles of the first extensively drug-resistant tuberculosis cases in Pará, Brazil"
-    authors_short: "Marcon D*, Sharma A* et al."
-    role: "joint first author"
-    venue: "Frontiers in Microbiology"
-    submitted: "2024-10"
-  - id: pseudomonas-phages
-    status: under_review
-    title: "Virome Assembly Reveals Draft Genomes of Native Pseudomonas Phages isolated from a Paediatric Bronchoalveolar Lavage Sample"
-    venue: "Microbiology Resource Announcements"
-    submitted: "2024-09"
   - id: gut-microbiome-t2dm
-    status: under_review
+    status: preprint
+    year: "2026"
     title: "Examining the composition of gut microbiota in a South African population: a comparative study between type 2 diabetes mellitus patients and non-diabetic individuals"
-  - id: mtbseq-nf
-    status: in_preparation
-    title: "MTBseq-nf: Enabling Scalable Tuberculosis Genomics \"Big Data\" Analysis through a User-Friendly Nextflow Wrapper for MTBseq pipeline"
-    authors_short: "Sharma A* et al."
-    role: "first author"
-    intended_venue: "PeerJ"
-  - id: choleraseq
-    status: in_preparation
-    title: "CholeraSeq: a comprehensive genomic automated pipeline for cholera surveillance and near real-time outbreak investigation"
-    authors_short: "Sharma A* et al."
-    role: "first author"
-    intended_venue: "Bioinformatics (Oxford)"
-  - id: ten-simple-rules
-    status: in_preparation
-    title: "Ten simple rules to build sustainable bioinformatics capacity using Nextflow and nf-core with a focus on early-mid career researchers: The Kids Institute case report"
-    authors_short: "Sharma A# et al."
-    role: "senior author"
-    intended_venue: "PLOS"
+    authors: "Pheeha SM, Ngom JT, Sharma A, Chale-Matsau B, Nel Van Zyl K, Manda S, Nyasulu PS"
+    venue: "Research Square"
+    doi: "10.21203/rs.3.rs-10781322/v1"
+    preprint_doi: "10.1101/2025.07.16.665184"
+  - id: amniotic-methylome-2025
+    status: preprint
+    year: "2025"
+    title: "Programming of the respiratory epithelium in utero - insights from the amniotic epithelial methylome"
+    authors: "Agudelo-Romero P, Iosifidis T, Lim J, Kresoje N, Hancock DG, Zhang G, Sharma A, Conradie T, Amin M, Karpievitch YV, Silva DT, Bosco A, Prescott SL, LeSouëf PN, Kicic-Starcevich E, Kicic A, Martino DJ, Stick SM"
+    venue: "medRxiv"
+    doi: "10.1101/2025.10.02.25337047"
   - id: gemibra-platform
     status: in_preparation
     title: "Leveraging the State of Whole Genome Sequencing for Precision Public Health in a High-Burden Tuberculosis Setting using the GEMIBRA Platform"
     intended_venue: "Discover Public Health"
+  - id: delhi-smog-2018
+    status: mentored
+    year: "2018"
+    title: "An Analytical Study to Find the Major Factors Behind the Great Smog of Delhi, 2016: Using Fundamental Data Sciences"
+    authors: "Sharma DK, Bhatt A, Kumar A"
+    venue: "Communications in Computer and Information Science (Springer), 195-207"
+    doi: "10.1007/978-981-10-8527-7_18"
+    notes: "Mentored the work; not a listed author per Crossref, so not rendered."
 
 presentations:
   - title: "A Pilot Study for Phylogenetic Assessment of Mycobacterium bovis from Marajó Island, Brazil, based on Whole Genome Sequencing"
@@ -488,15 +598,20 @@ skills:
     databases: ["PostgreSQL", "MS SQL", "Neo4j", "MongoDB", "Firebase"]
 
 open_questions:
-  - "PhD start: 2023-02 (2023 CVs, 'since 2023') vs 2024-02 (SAMRC docx, Oct 2024). 2023-02 used."
+  - "choleraseq: older CVs say first author; the published list has Sharma second of 9. Add equal_contribution and asterisks if co-first."
+  - "magma-2023 and xdr-para equal-contribution asterisks come from the old CVs, not from Crossref."
   - "B.Tech field: Information Technology (most) vs Computer Science (2023 and 2024 docx)."
   - "One June 2024 slide deck gives the B.Tech as Federal University of Pará; treated as an error."
   - "MSc end: 2021-02 used; one version says November 2020, another has a 'March 2020 - February 2020' typo."
   - "The Stellenbosch 'Programmer' entry (Aug 2024) reuses the Telethon Kids text verbatim; confirm the description and how it relates to the GENPATH entry."
-  - "Seqera end: 2022-12 used; one version says December 2021."
   - "BioSharp: three different titles and an end date given as 2023 or open; confirm which is current."
   - "SAMRC bursary years: 2023 vs '2023, 2024'. Oracle credits: 2023-2025 vs 2023-2026 (later used)."
-  - "Lead author surname is 'Heupink'; the website CV says 'Heupinkin'."
-  - "The 2024 CVs show Genomic Diversity (CAS) as 2023, Lineage 1 susceptibility as 2020 or 2021; verify years against ORCID."
-  - "All under_review and in_preparation items need a status check."
   - "posts/_metadata.yml carries a different ORCID iD (0000-0002-7445-6620), probably template residue."
+  - "Telethon Kids: ORCID has 'Research Fellow (Honorary Position)', 2023-03 to 2023-12; this file has 'Senior Data Scientist', 2023-03 to 2024-07."
+  - "Devnagri start: ORCID 2017-08 (overlaps Fourtek) vs 2018-01 here."
+  - "BioSharp end: ORCID 2023-01 vs '2023' here."
+  - "B.Tech end: ORCID 2016-06 vs 2016-07 here."
+  - "Proximity title: ORCID 'Senior Software Engineer' vs 'Senior Full Stack Software Engineer (Consultant)' here."
+  - "gemibra-platform: only a 2024 poster found (10.5281/zenodo.14251018); is the journal paper still planned?"
+  - "ORCID work 98085651 has a broken DOI (10.1590/0074-0276020517); the correct one is 10.1590/0074-02760200517."
+  - "Not on ORCID, add there: 10.1186/s12936-026-06123-4 and 10.3389/fpubh.2025.1668926."

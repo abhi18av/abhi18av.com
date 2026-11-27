@@ -6,6 +6,10 @@ default: build
 setup:
     raco pkg install --auto --skip-installed pollen yaml
 
+# refresh ../_data/orcid.yaml from the public ORCID record (network)
+orcid:
+    racket import-orcid.rkt
+
 # run Pollen only; the cache is reset because it does not track the YAML files
 markdown:
     raco pollen reset . >/dev/null

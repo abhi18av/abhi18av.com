@@ -91,12 +91,13 @@
    " "
    (let ([a (or (ref p "authors") (ref p "authors_short"))])
      (and a (format "~a." (md (string-trim a "." #:left? #f)))))
-   (format "*~a*." (md (ref p "title")))
+   (format "*~a*." (md (string-trim (ref p "title") "." #:left? #f)))
    (let ([v (or (ref p "venue")
                 (let ([i (ref p "intended_venue")]) (and i (format "Intended journal: ~a" i))))])
      (and v (format "~a." (md v))))
    (let ([y (ref p "year")]) (and y (format "(~a)" y)))
    (and doi (format "<https://doi.org/~a>" doi))
+   (and (ref p "equal_contribution") "(\\* equal contribution.)")
    (and (equal? (ref p "status") "accepted") "(Accepted.)")))
 
 (define (publications . statuses)
@@ -105,6 +106,10 @@
   (string-join (for/list ([p (in-list chosen)] [n (in-naturals 1)])
                  (format "~a. ~a" n (publication p)))
                "\n"))
+
+(define (publication-section heading status)
+  (define body (publications status))
+  (if (equal? body "") "" (format "## ~a\n\n~a" heading body)))
 
 (define (grants)
   (bullets (for/list ([g (section "grants_and_awards")])
@@ -132,17 +137,38 @@
   (bullets (for/list ([c (section "collaboration_network")])
              (format "**~a:** ~a" (md (ref c "country")) (md (string-join (ref c "partners") "; "))))))
 
-;; Empty until orcid.yaml has been filled in.
+;; ORCID works that are not already listed from cv.yaml: posters, talks,
+;; software, protocols. Peer-review reports are not outputs.
+(define (norm title)
+  (list->string (for/list ([c (in-string (string-downcase title))]
+                           #:when (or (char-alphabetic? c) (char-numeric? c)))
+                  c)))
+
+(define (listed-keys)
+  (for*/list ([p (in-list (section "publications"))]
+              [k (in-list '("doi" "preprint_doi" "correction_doi" "title"))]
+              [v (in-value (ref p k))]
+              #:when v)
+    (if (equal? k "title") (norm v) (string-downcase v))))
+
 (define (orcid-works)
-  (define works (or (ref orcid "works") '()))
+  (define listed (listed-keys))
+  (define works
+    (filter (λ (w)
+              (define d (ref w "doi"))
+              (not (or (equal? (ref w "type") "review")
+                       (and d (member d listed))
+                       (member (norm (ref w "title")) listed))))
+            (or (ref orcid "works") '())))
   (if (null? works)
       ""
       (string-append
-       "## Works listed on ORCID\n\n"
+       "## Other outputs listed on ORCID\n\n"
        (bullets (for/list ([w (in-list works)])
                   (join-present
                    " "
-                   (format "*~a*." (md (ref w "title")))
+                   (format "*~a*." (md (string-trim (ref w "title") "." #:left? #f)))
+                   (format "~a." (string-titlecase (string-replace (ref w "type") "-" " ")))
                    (let ([j (ref w "journal")]) (and j (format "~a." (md j))))
                    (let ([y (ref w "year")]) (and y (format "(~a)" y)))
                    (let ([d (ref w "doi")]) (and d (format "<https://doi.org/~a>" d)))))))))

@@ -32,13 +32,11 @@ format:
 
 ◊(publications "published" "accepted")
 
-## Under review
+◊(publication-section "Preprints" "preprint")
 
-◊(publications "under_review")
+◊(publication-section "Under review" "under_review")
 
-## In preparation
-
-◊(publications "in_preparation")
+◊(publication-section "In preparation" "in_preparation")
 
 ◊(orcid-works)
 
