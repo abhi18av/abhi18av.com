@@ -1,0 +1,20 @@
+# Reserved for data pulled from ORCID. Kept separate from cv.yaml so the
+# import can overwrite this whole file without touching hand-curated content.
+#
+# THIS REPOSITORY IS PUBLIC. Import public ORCID fields only.
+
+orcid_id: "0000-0002-6402-6993"
+url: "https://orcid.org/0000-0002-6402-6993"
+retrieved_on: null   # YYYY-MM-DD, set by the importer
+source: null         # e.g. the public API version used
+
+employments: []
+educations: []
+qualifications: []
+distinctions: []
+memberships: []
+services: []
+fundings: []
+peer_reviews: []
+research_resources: []
+works: []            # suggested keys: put_code, type, title, journal, year, doi, url
