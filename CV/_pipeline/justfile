@@ -14,6 +14,7 @@ orcid:
 markdown profile="academia" theme="":
     raco pollen reset . >/dev/null
     CV_PROFILE={{profile}} CV_THEME={{theme}} raco pollen render cv.qmd.pp
+    CV_PROFILE={{profile}} CV_THEME={{theme}} python3 docxref.py
 
 # PDF and DOCX for one profile, optionally with another theme
 build profile="academia" theme="": (markdown profile theme)
@@ -34,6 +35,10 @@ all:
 lengths theme="":
     for p in industry-1p industry-2p industry-3p academia-1p academia-2p academia-3p extended; do just markdown $p {{theme}} >/dev/null && quarto render cv.qmd --to typst --output len-$p{{ if theme == "" { "" } else { "-" + theme } }}.pdf --quiet; done
     python3 lengths.py out/len-*.pdf
+
+# regenerate the website CV page (review the diff before merging to master)
+web: (markdown "web")
+    cp cv.qmd ../cv-eng/index.qmd
 
 clean:
     rm -rf cv.qmd out compiled profiles/compiled assets .quarto

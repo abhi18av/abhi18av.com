@@ -6,7 +6,7 @@
 #show heading.where(level: 1): it => block(above: 0.9em, below: 0.55em, width: 100%, sticky: true,
   stroke: (bottom: 0.7pt + accent), inset: (bottom: 3pt),
   text(size: 10.5pt, weight: "bold", fill: accent, smallcaps(it.body)))
-#show heading.where(level: 2): it => block(above: 0.7em, below: 0.35em, sticky: true,
+#show heading.where(level: 2): it => block(above: 1.1em, below: 0.35em, sticky: true,
   text(size: 9.4pt, weight: "bold", it.body))
 #show link: it => underline(text(fill: accent, it))
 #let cvdate(d) = [#h(1fr)#d]

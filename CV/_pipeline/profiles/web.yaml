@@ -1,0 +1,28 @@
+# The CV page on the website, written to ../cv-eng/index.qmd by `just web`.
+web: true
+tags: [academia]
+theme: modern
+title: "🇬🇧 Curriculum vitae (CV)"
+links: [orcid, github, linkedin]
+layout:
+  - section: education
+  - section: experience
+    exclude: [sabbatical, peoplemetrix]
+    max_highlights: 2
+    detailed: 5
+  - section: grants
+  - section: publications
+    title: "Peer-reviewed publications"
+  - section: publications
+    title: "Books"
+    statuses: [book]
+  - section: publications
+    title: "Preprints"
+    statuses: [preprint]
+  - section: publications
+    title: "In preparation"
+    statuses: [under_review, in_preparation]
+  - section: service
+  - section: skills
+  - section: languages
+  - section: network

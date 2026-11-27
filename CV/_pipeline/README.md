@@ -57,8 +57,11 @@ Themes are `themes/<name>.typ`: `modern` (two columns), `boxed` (grey bars),
 (two columns), `brilliant`, `modern-cv`, `imprecv` and `basic`: our own Typst
 rewrites of the looks of Awesome-CV, AltaCV, brilliant-CV, modern-cv, imprecv and
 basic-typst-resume-template. No code was copied from those projects.
-Compare them all with `just gallery`. They style the PDF only; DOCX is a plain
-single-column document with the same content.
+Compare them all with `just gallery`. DOCX is single-column; `docxref.py` gives it the theme's
+fonts, accent colour, spacing and margins.
+
+`just web` regenerates the website CV page, `CV/cv-eng/index.qmd`, from
+`profiles/web.yaml`; do not edit that page by hand.
 
 Phone and address go in `../_data/private.yaml` (`phone:`, `address:`), which is
 git-ignored. A build that reads it must not be published.
