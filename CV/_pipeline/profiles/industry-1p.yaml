@@ -1,0 +1,28 @@
+# Industry, 1 page: recent roles, impact first.
+tags: [industry]
+theme: altacv
+subtitle: "Bioinformatics, data and workflow engineering"
+links: [website, github, linkedin]
+emails: ["abhi18av@outlook.com"]
+layout:
+  - columns:
+      widths: [68, 32]
+      left:
+        - section: summary
+        - section: experience
+          include: [genpath, tki, seqera, biosharp, proximity, devnagri]
+          max_highlights: 3
+          tech: true
+      right:
+        - section: skills
+          groups: [current]
+        - section: education
+          brief: true
+        - section: certifications
+          limit: 2
+        - section: languages
+        - section: publications
+          title: "Selected publications"
+          include: [mtbseq-nf, choleraseq, magma-2023]
+          max_authors: 3
+          short_links: true

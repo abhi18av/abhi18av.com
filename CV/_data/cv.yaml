@@ -1,0 +1,734 @@
+# Master CV data: the union of every CV version found, newest wording preferred.
+# Compiled 2026-11-27. Newest source document is dated 2024-10-22, so nothing
+# here is more recent than that unless someone adds it.
+#
+# THIS REPOSITORY IS PUBLIC. Do not add phone numbers, postal addresses, birth
+# date, ID numbers, referee contacts or exam scores.
+#
+# ORCID records live in orcid.yaml, not here.
+# Dates are quoted strings: YYYY or YYYY-MM. end: "present" means open-ended
+# as of the source document, not verified today.
+# Disagreements between sources are listed under `open_questions`.
+
+meta:
+  schema_version: 1
+  compiled_on: "2026-11-27"
+  newest_source: "2024-10-22"
+
+person:
+  name: "Abhinav Sharma"
+  citation_name: "Sharma A"
+  nationality: "Indian"
+  emails:
+    - "abhinavsharma@sun.ac.za"
+    - "abhi18av@outlook.com"
+  links:
+    website: "https://abhi18av.com"
+    orcid: "https://orcid.org/0000-0002-6402-6993"
+    github: "https://github.com/abhi18av"
+    linkedin: "https://www.linkedin.com/in/abhi18av/"
+    lattes: "http://lattes.cnpq.br/3571867438832184"
+
+summaries:
+  engineering_motto: >-
+    Engineering is about building things and helping people. I'm highly motivated
+    to contribute my skills towards this goal in my career.
+  career_interests: "Front-end engineering and data science (2020 versions)."
+
+education:
+  - id: phd
+    degree: "PhD Candidate, Bioinformatics"
+    institution: "Stellenbosch University"
+    unit: "Division of Molecular Biology and Human Genetics, Bioinformatics Research Unit"
+    country: "South Africa"
+    start: "2023-02"
+    end: "present"
+    supervisor: "Prof. Gian van der Spuy"
+    goal: >-
+      Next-generation machine-learning tools for public health surveillance and
+      personalised treatment of individuals with tuberculosis.
+  - id: msc
+    degree: "Master of Science, Data Science"
+    institution: "Liverpool John Moores University"
+    country: "United Kingdom"
+    start: "2020-03"
+    end: "2021-02"
+    honours: "cum laude"
+    thesis: >-
+      Machine learning applied to drug resistance prediction for Mycobacterium
+      tuberculosis using WGS data.
+  - id: pgd
+    degree: "Post-graduate Diploma, Data Science"
+    institution: "International Institute of Information Technology, Bangalore"
+    country: "India"
+    start: "2019-03"
+    end: "2020-02"
+    notes: "Machine learning theory and cross-industry applications."
+  - id: btech
+    degree: "Bachelor of Technology, Information Technology"
+    institution: "Delhi Technological University (formerly Delhi College of Engineering)"
+    country: "India"
+    start: "2012-08"
+    end: "2016-07"
+    thesis: "Computational linguistics."
+    notes: "All India Rank of about 9000 among 1.2 million candidates."
+
+experience:
+  - id: genpath
+    organisation: "Stellenbosch University (GENPATH Africa consortium)"
+    roles: ["Bioinformatician (Programmer)"]
+    location: "Remote"
+    start: "2024-08"
+    end: "present"
+    highlights:
+      - "Bioinformatic analysis, pipeline and SOP implementation, data management."
+      - "Analysis of omics and lung X-ray data for GENPATH research groups."
+      - "Reproducible methods for clinical studies such as AERIAL."
+      - "Training development in computer science and bioinformatics."
+  - id: cnpq
+    organisation: "National Council for Scientific and Technological Development (CNPq), Brazil"
+    programmes: ["REVIGET", "GEMIBRA"]
+    roles: ["Bioinformatician and Capacity Building Mentor"]
+    start: "2024"
+    end: "present"
+    highlights:
+      - "Bioinformatic analysis, pipeline and SOP implementation, data management."
+      - "Training development in computer science and bioinformatics."
+  - id: torch
+    organisation: "TORCH Consortium"
+    roles: ["Software Development (Nextflow pipeline)"]
+    start: "2022"
+    end: "2024"
+    highlights:
+      - "MAGMA pipeline development and maintenance."
+  - id: tki
+    organisation: "Telethon Kids Institute"
+    roles: ["Senior Data Scientist"]
+    location: "Remote, Australia"
+    start: "2023-03"
+    end: "2024-07"
+    highlights:
+      - "Assisted research groups with omics and lung X-ray analysis across clinical trials."
+      - "Implemented reproducible methods for clinical studies such as AERIAL."
+      - "Raised institute proficiency in Nextflow and nf-core best practice on Setonix HPC and Google academic cloud credits."
+  - id: seqera
+    organisation: "Seqera Labs"
+    roles: ["Nextflow Specialist and Customer Success", "Nextflow expert and Customer solutions"]
+    location: "Remote, Spain"
+    url: "https://seqera.io/"
+    start: "2020-10"
+    end: "2022-12"
+    highlights:
+      - "Helped top biopharma companies optimise AWS and Azure analysis environments and debug pipelines."
+      - "Worked with pharma and biomedicine clients such as AstraZeneca and Johnson & Johnson."
+      - "Wrote and maintained Tower usage and installation documentation."
+      - "Contributed to the core Nextflow runtime, including the Azure integration plugin."
+      - "Quality assurance and product design for Nextflow Tower."
+      - "Supported deployments on SLURM, LSF, AWS Batch, Google Cloud Life Sciences and Azure Batch."
+    tech: ["Nextflow", "AWS", "Azure", "Bash", "PowerShell", "Docker", "Kubernetes", "MkDocs"]
+  - id: biosharp
+    organisation: "BioSharp OÜ"
+    roles: ["CEO and Lead Bioinformatician", "Principal Data Scientist", "Curriculum and Bioinformatics Lead"]
+    location: "Remote, Estonia"
+    url: "https://biosharp.net/"
+    start: "2020-08"
+    end: "2023"
+    highlights:
+      - "Data science and data engineering services to multiple clients."
+      - "Training courses and workshops for capacity building in several countries."
+      - "Nextflow pipeline deployment for large pharma companies on Kubernetes, SLURM and cloud batch services."
+      - "Open-source Nextflow pipelines for pathogens, including Mycobacterium tuberculosis."
+    tech: ["Python", "R", "Nextflow", "Groovy", "Snakemake", "BioConda", "Docker", "Singularity", "Kubernetes", "Azure"]
+  - id: proximity
+    organisation: "Proximity Labs Pvt. Ltd."
+    roles: ["Senior Full Stack Software Engineer (Consultant)"]
+    location: "Remote"
+    url: "http://proximity.tech/"
+    start: "2020-02"
+    end: "2020-08"
+    highlights:
+      - "Modernised espncricinfo.com with an international team from Disney, ESPN and Hotstar."
+      - "Rebuilt the frontend as a performant progressive web app focused on UX, performance and caching."
+      - "Implemented SEO, ad injection and a GDPR-compliant analytics system."
+      - "Ported a monolithic Perl/MySQL codebase to Core-API and Consumer-API microservices."
+    tech: ["NextJS", "TypeScript", "NestJS", "MySQL", "AWS", "Microservices"]
+  - id: oss-contractor
+    organisation: "Open source (Fulcro, conda-forge, nf-core, Nextflow)"
+    roles: ["Contributor and independent contractor"]
+    start: "2019-06"
+    end: "2020-01"
+    highlights:
+      - "Contributed a new API namespace for client-side state management in Fulcro."
+      - "Built an AsciiDoc pre-processor macro to port Fulcro documentation examples."
+      - "Packaging work with conda-forge and NixOS."
+      - "DevOps for genomic Nextflow pipelines with University of Rio de Janeiro and Chan Zuckerberg fellows."
+      - "AWS workload design and cost-effective genomic analysis consulting."
+  - id: alumnai
+    organisation: "AlumnAI Academy"
+    roles: ["Head of Product (Consultant)"]
+    location: "Remote (Bangalore, Mauritius)"
+    start: "2019-03"
+    end: "2019-06"
+    highlights:
+      - "Managed five AI specialists developing AI and data science master's curricula."
+      - "Agile curriculum development, user and competitor research, marketing coordination."
+  - id: devnagri
+    organisation: "Devnagri"
+    roles: ["Chief Technology Officer"]
+    location: "Noida, India"
+    url: "https://devnagri.com/"
+    start: "2018-01"
+    end: "2019-02"
+    highlights:
+      - "Led a 15-person engineering and design team building AI-driven localisation for Indian languages."
+      - "Built the NLP translation engine, a cross-platform CLI, web scrapers and data transformation services."
+      - "Worked with large B2B customers on roadmap and product decisions."
+      - "Recruiting, performance reviews, salary and promotion decisions."
+      - "Represented the company at FICCI, ILIA and RISE 2018 (Hong Kong)."
+    tech: ["Clojure", "Python", "spaCy", "TensorFlow", "Keras", "Neo4j", "AWS", "Beautiful Soup"]
+  - id: fourtek
+    organisation: "Fourtek IT Solutions Pvt. Ltd."
+    roles: ["Machine Learning Engineer"]
+    location: "Noida, India"
+    url: "https://www.fourtek.com/"
+    start: "2017-08"
+    end: "2017-12"
+    highlights:
+      - "Custom spaCy parsers for Hindi, Urdu and Punjabi."
+      - "Designed the automated translation pipeline; the project was spun off as Devnagri."
+    tech: ["spaCy", "Keras", "TensorFlow", "AWS", "Python"]
+  - id: sabbatical
+    organisation: "Self-directed study"
+    roles: ["Educational sabbatical"]
+    start: "2016-08"
+    end: "2017-07"
+    highlights:
+      - "Completed 60 to 70+ Coursera courses and mentored undergraduates in data science."
+  - id: peoplemetrix
+    organisation: "Peoplemetrix Pvt. Ltd."
+    roles: ["Co-Founder and Chief Technology Officer"]
+    location: "Noida, India"
+    start: "2015-08"
+    end: "2016-07"
+    highlights:
+      - "Built a dashboard to speed up startup investment due diligence."
+    tech: ["D3.js", "Backbone.js", "Flask", "MySQL", "Neo4j"]
+
+research_collaborations:
+  - organisation: "Universidade Federal do Rio de Janeiro"
+    role: "Scientific collaborator"
+    start: "2017-06"
+    end: "2018-03"
+    notes: "Whole-genome analysis pipelines and publications with Dr. Emilyn Costa Conceição."
+
+collaboration_network:
+  - country: "South Africa"
+    partners:
+      - "Stellenbosch University TB Genomics (Rob Warren)"
+      - "CERI (Tulio de Oliveira)"
+      - "Stellenbosch University Host Genetics (Marlo Möller)"
+      - "Africa Microbiome Institute (Kristien Nel Van Zyl)"
+      - "University of the Western Cape (Alan Christoffels)"
+      - "University of Limpopo (Ivy Rukasha)"
+      - "DIPLOMICS (Mhlekazi Molatoli)"
+  - country: "Brazil"
+    partners:
+      - "Instituto Evandro Chagas (Karla Lima)"
+      - "Fiocruz-IOC (Philip Suffys)"
+      - "Fiocruz-INI (Cristina Lourenço)"
+      - "UNIFESP (Cristina Viana)"
+      - "UNIPEX (Patricia Reis)"
+      - "USP (Ana Marcia Guimarães)"
+      - "UFC (Cristiane Frota)"
+  - country: "Zambia"
+    partners: ["Tropical Diseases Research Centre, Ndola (Kabengele Keith)"]
+  - country: "Belgium"
+    partners: ["University of Antwerp (Annelies Van Rie)", "University Hospital Ghent (Tom Sante)"]
+  - country: "Australia"
+    partners: ["The Kids Institute and University of Western Australia (Patricia Agudelo-Romero)"]
+  - country: "Spain"
+    partners: ["nf-core and Nextflow communities, Seqera Labs (Ambassador)"]
+  - country: "United Kingdom"
+    partners: ["LSHTM (Jody Phelan)"]
+
+# status: published | book | preprint | accepted | under_review | in_preparation | mentored
+# Checked 2026-11-27 against ORCID, Crossref and DataCite. in_preparation items
+# are still as of the October 2024 CVs. mentored entries are not rendered.
+publications:
+  - id: capacity-ten-rules-2026
+    status: published
+    year: "2026"
+    title: "Ten simple rules to build genomics capacity for routine laboratory practice in the Global South"
+    authors: "Conceição EC, Sharma A, Marcon DJ, Ribeiro LR, dos Santos DKC, Freitas LEdO, Souza AB, de Jesus HNR, Lourenço MCdS, Andrade VdGD, de Oliveira MAA, Ramos TCA, Mesquita Cavalcante ÍJ, de Melo ALeS, Ismail N, de Oliveira T, Warren RM, Ferreira AA, Bessa TCB, Frota CC, Suffys PN, Lima KVB, REVIGET Consortium"
+    venue: "PLOS Computational Biology 22(10):e1014863"
+    doi: "10.1371/journal.pcbi.1014863"
+  - id: plasmodium-workflows-2026
+    status: published
+    year: "2026"
+    title: "Workflow management systems and reproducible pipelines for Plasmodium falciparum genomic surveillance: tools, design principles and infrastructure challenges"
+    authors: "Igiraneza C, de Castro Silva D, Zemzem F, Musopole HT, Sharma A, Ndoli JM, Wilkinson E, Van der Auwera G, da Câmara Ribeiro-Dantas M, Mutesa L, Menard D"
+    venue: "Malaria Journal 25(1):428"
+    doi: "10.1186/s12936-026-06123-4"
+  - id: mac-discordance-2026
+    status: published
+    year: "2026"
+    title: "Diagnostic Discordance During MDR-TB Treatment: Retrospective Identification of Mycobacterium avium Complex-Associated Nontuberculous Mycobacterium by Whole-Genome Sequencing"
+    authors: "Rukasha I, Kaapu KG, Nemaguvhuni NF, Wells-Hunter F, Sharma A, Phelan JE, Kolobe MJ, Lekalakala-Mokaba MR, Warren RM, Costa Conceição E"
+    venue: "Microorganisms 14(7):1596"
+    doi: "10.3390/microorganisms14071596"
+  - id: legionella-2026
+    status: published
+    year: "2026"
+    title: "Draft genome sequence of Legionella pneumophila strains isolated from engineered water systems in Brazil"
+    authors: "de Melo Ferrari DD, Machado E, Conceição EC, Sharma A, Lima S, Lima KVB, Teixeira RLdF, Magdinier Gomes H, Suffys P"
+    venue: "Microbiology Resource Announcements 15(5):e01332-25"
+    doi: "10.1128/mra.01332-25"
+  - id: venezuelense-2026
+    status: published
+    year: "2026"
+    title: "Description and complete genome sequence of Mycobacterium venezuelense sp. nov., a rapidly growing species recovered from a soft tissue infection"
+    authors: "Palacios YYP, Barreto LBPF, Sisco MC, Conceição EC, Sharma A, das Chagas de Sousa F, da Silva Lourenço Carvalho G, Barbosa de Lira DA, Moreira de Sousa Melo B, Pérez-Alfonzo R, Ortega Diaz JE, Claro Almea FE, Silva D, Machado E, Vasconcellos SEG, Suffys P, Cristina da Silva Lourenço M, de Waard JH"
+    venue: "Frontiers in Microbiology 17:1780266"
+    doi: "10.3389/fmicb.2026.1780266"
+  - id: false-bay-2026
+    status: published
+    year: "2026"
+    title: "Antimycobacterial activity of intertidal sediment-derived bacteria from False Bay, South Africa"
+    authors: "Thagulisi F, Baatjies L, Sharma A, Ngom JT, Nyambo K, Jooste T, Tapfuma KI, Mavumengwana V"
+    venue: "Frontiers in Microbiology 16:1745248"
+    doi: "10.3389/fmicb.2025.1745248"
+  - id: choleraseq
+    status: published
+    year: "2025"
+    title: "CholeraSeq: a comprehensive genomic pipeline for cholera surveillance and near real-time outbreak investigation"
+    authors: "Tagliamonte MS, Sharma A, Riva A, Moir M, Salemi M, Baxter C, de Oliveira T, Mavian CN, Wilkinson E"
+    venue: "Bioinformatics 42(1):btaf665"
+    doi: "10.1093/bioinformatics/btaf665"
+  - id: mtbseq-nf
+    status: published
+    year: "2025"
+    title: "MTBseq-nf: Enabling Scalable Tuberculosis Genomics “Big Data” Analysis Through a User-Friendly Nextflow Wrapper for MTBseq Pipeline"
+    authors: "Sharma A, Marcon DJ, Loubser J, Lima KVB, van der Spuy G, Conceição EC"
+    venue: "Microorganisms 13(12):2685"
+    doi: "10.3390/microorganisms13122685"
+    role: "first author"
+    preprint_doi: "10.1101/2025.04.17.649337"
+  - id: mgit-wgs-review-2025
+    status: published
+    year: "2025"
+    title: "Mycobacterium tuberculosis cultured in MGIT media for whole-genome sequencing application: a systematic literature review and meta-analysis"
+    authors: "Conceição EC, Wells F, Sharma A, Haffejee M, Mann B, Ngom JT, Omar S, Loubser J, Fuertes MdD, Rennie V, Dippenaar A, Heupink T, de Oliveira T, Van der Spuy G, Van Rie A, Warren RM"
+    venue: "Microbial Genomics 11(11)"
+    doi: "10.1099/mgen.0.001565"
+  - id: reviget-protocol-2025
+    status: published
+    year: "2025"
+    title: "Consolidation of a genomic epidemiological surveillance network for tuberculosis (REVIGET) in northern and northeastern Brazil: a study protocol"
+    authors: "Conceição EC, Lima KVB, Frota CC, Bessa TCB, Ferreira AA, Sharma A, Marcon DJ, Ribeiro LR, Souza AB, dos Santos DKC, Alberio CAA, Guimarães RJdPSe, Furlaneto IP, Freitas LEdO, Amador EO, de Jesus HNR, Barreto LBPF, Lourenço MCS, de Oliveira T, Warren RM, REVIGET Consortium"
+    venue: "Frontiers in Public Health 13:1668926"
+    doi: "10.3389/fpubh.2025.1668926"
+    preprint_doi: "10.1101/2025.05.29.25328602"
+  - id: limpopo-capacity-2025
+    status: published
+    year: "2025"
+    title: "Empowering tuberculosis genomic surveillance in Limpopo, South Africa through capacity building"
+    authors: "Makondo VT, Kaapu KG, Wells F, Sharma A, Lekalakala-Mokaba MR, Warren R, Conceição EC, Rukasha I"
+    venue: "Frontiers in Public Health 13:1567382"
+    doi: "10.3389/fpubh.2025.1567382"
+  - id: ten-simple-rules
+    status: published
+    year: "2025"
+    title: "Advancing bioinformatics capacity through Nextflow and nf-core: lessons from an early-to mid-career researchers–focused program at The Kids Research Institute Australia"
+    authors: "Agudelo-Romero P, Conradie T, Caparros-Martin JA, Martino DJ, Kicic A, Stick SM, Hakkaart C, Sharma A, the Theme Collaboration Group"
+    venue: "Frontiers in Bioinformatics 5:1610015"
+    doi: "10.3389/fbinf.2025.1610015"
+  - id: cholera-malawi-2025
+    status: published
+    year: "2025"
+    title: "Genomic Surveillance of Climate-Amplified Cholera Outbreak, Malawi, 2022–2023"
+    authors: "Chabuka L, Choga WT, Mavian CN, Moir M, Morgenstern C, Tegaly H, Sharma A, Wilkinson E, Naidoo Y, Inward R, Bhatt S, WilliamWint GR, Khan K, Bogoch II, Kraemer MUG, Lourenço J, Baxter C, Tagliamonte M, Salemi M, Lessells RJ, Mitambo C, Chitatanga R, Bitilinyu-Bango J, Chiwaula M, Chavula Y, Bukhu M, Manda H, Chitenje M, Malolo I, Mwanyongo A, Mvula B, Nyenje M, de Oliveira T, Kagoli M"
+    venue: "Emerging Infectious Diseases 31(6)"
+    doi: "10.3201/eid3106.240930"
+  - id: target-methylseq-qc-2025
+    status: published
+    year: "2025"
+    title: "target-methylseq-qc: a lightweight pipeline for collecting metrics from targeted sequence mapping files."
+    authors: "Sharma A, Conradie T, Martino D, Stick S, Agudelo-Romero P"
+    venue: "Journal of Open Source Software 10(109):7608"
+    doi: "10.21105/joss.07608"
+    role: "first author"
+  - id: xdr-para
+    status: published
+    year: "2025"
+    title: "Comprehensive genomic surveillance reveals transmission profiles of extensively drug-resistant tuberculosis cases in Pará, Brazil"
+    authors: "Marcon DJ*, Sharma A*, Souza AB, Barros RB, Andrade VdGD, Guimarães RJdPS, Lima LNG, Monteiro LHMT, Quaresma AJPG, Ribeiro LR, Suffys PN, Warren RM, Alberio CAA, Lima KVB, Conceição EC"
+    venue: "Frontiers in Microbiology 15:1514862"
+    doi: "10.3389/fmicb.2024.1514862"
+    role: "joint first author"
+    equal_contribution: true
+  - id: pseudomonas-phages
+    status: published
+    year: "2025"
+    title: "Virome assembly reveals draft genomes of native Pseudomonas phages isolated from a paediatric bronchoalveolar lavage sample"
+    authors: "Agudelo-Romero P, Caparros-Martin JA, Sharma A, Saladié M, Sly PD, Stick SM, O'Gara F, COMBAT study group"
+    venue: "Microbiology Resource Announcements 14(2):e01030-24"
+    doi: "10.1128/mra.01030-24"
+  - id: combat-cf-par1
+    status: published
+    year: "2024"
+    title: "A near-complete genome of the uncultured Staphylococcus aureus phage COMBAT-CF_PAR1 isolated from the lungs of an infant with cystic fibrosis"
+    authors: "Agudelo-Romero P, Caparros-Martin JA, Sharma A, Saladié M, Sly PD, Stick SM, O´Gara F, COMBAT study group"
+    venue: "Microbiology Resource Announcements 13(12):e01047-24"
+    doi: "10.1128/mra.01047-24"
+  - id: amazon-mdr-2024
+    status: published
+    year: "2024"
+    title: "A Genome-Focused Investigation Reveals the Emergence of a Mycobacterium tuberculosis Strain Related to Multidrug-Resistant Tuberculosis in the Amazon Region of Brazil"
+    authors: "Conceição EC, Loubser J, Guimarães AEdS, Sharma A, Rutaihwa LK, Dippenaar A, Salvato RS, de Paula Souza e Guimarães RJ, da Silva Lourenço MC, Barros WA, Cardoso NC, Warren RM, Gagneux S, Grinsztejn BGJ, Suffys PN, Lima KVB"
+    venue: "Microorganisms 12(9):1817"
+    doi: "10.3390/microorganisms12091817"
+  - id: terrae-2024
+    status: published
+    year: "2024"
+    title: "Description of new species of Mycobacterium terrae complex isolated from sewage at the São Paulo zoological park foundation in Brazil"
+    authors: "Romagnoli CL, Conceição EC, Machado E, Barreto LBPF, Sharma A, Silva NM, Marques LE, Juliano MA, da Silva Lourenço MC, Digiampietri LA, Suffys PN, Leão SC, Viana-Niero C"
+    venue: "Frontiers in Microbiology 15:1335985"
+    doi: "10.3389/fmicb.2024.1335985"
+    correction_doi: "10.3389/fmicb.2026.1881582"
+  - id: magma-2023
+    status: published
+    year: "2023"
+    title: "The MAGMA pipeline for comprehensive genomic analyses of clinical Mycobacterium tuberculosis samples"
+    role: "joint first author"
+    authors: "Heupink TH*, Verboven L*, Sharma A*, Rennie V, de Diego Fuertes M, Warren RM, Van Rie A"
+    venue: "PLOS Computational Biology 19(11):e1011648"
+    doi: "10.1371/journal.pcbi.1011648"
+    equal_contribution: true
+  - id: cas-lineage3-2023
+    status: published
+    year: "2023"
+    title: "Genomic Diversity of the Rarely Observed Genotype of the Mycobacterium tuberculosis Central Asian (CAS) Lineage 3 from North Brazil"
+    authors: "Conceição EC, da Conceição ML, Marcon DJ, Loubser J, Andrade GL, Silva SPD, Cruz ACR, Sharma A, Suffys P, Lima KVB"
+    venue: "Microorganisms 11(1):132"
+    doi: "10.3390/microorganisms11010132"
+    pmid: "36677424"
+    pmcid: "PMC9862801"
+  - id: ml-review-2022
+    status: published
+    year: "2022"
+    title: "Tuberculosis drug resistance profiling based on machine learning: A literature review"
+    authors: "Sharma A, Machado E, Lima KVB, Suffys PN, Conceição EC"
+    role: "first author"
+    venue: "Brazilian Journal of Infectious Diseases 26(1):102332"
+    doi: "10.1016/j.bjid.2022.102332"
+    pmid: "35176257"
+    pmcid: "PMC9387475"
+  - id: alcaligenes-2021
+    status: published
+    year: "2021"
+    title: "Whole-Genome Sequencing of Alcaligenes faecalis HZ01, with Potential to Inhibit Nontuberculous Mycobacterial Growth"
+    authors: "Fernandes HMZ, Conceição EC, da Silva SP, Machado E, Sisco MC, Sharma A, Lima KVB, da Conceição ML, da Silva Carvalho AC, Miranda KR, Silva Duarte R, Alviano DS, da Silva Dias RC"
+    venue: "Microbiology Resource Announcements 10(39):e0052121"
+    doi: "10.1128/MRA.00521-21"
+    pmid: "34591668"
+    pmcid: "PMC8483659"
+  - id: brazil-molepi-2021
+    status: published
+    year: "2021"
+    title: "Molecular epidemiology of Mycobacterium tuberculosis in Brazil before the whole genome sequencing era: a literature review"
+    authors: "Conceição EC, Salvato RS, Gomes KM, Guimarães AEDS, da Conceição ML, Souza e Guimarães RJP, Sharma A, Furlaneto IP, Barcellos RB, Bollela VR, Anselmo LMP, Sisco MC, Niero CV, Ferrazoli L, Refrégier G, Lourenço MCDS, Gomes HM, de Brito AC, Catanho M, Duarte RS, Suffys PN, Lima KVB"
+    venue: "Memórias do Instituto Oswaldo Cruz 116:e200517"
+    doi: "10.1590/0074-02760200517"
+    pmid: "33729319"
+    pmcid: "PMC7976556"
+  - id: africanum-2020
+    status: published
+    year: "2020"
+    title: "Characterization of Mycobacterium tuberculosis var. africanum isolated from a patient with pulmonary tuberculosis in Brazil"
+    authors: "Rabahi MF, Conceição EC, de Paiva LO, Souto MVML, Sisco MC, de Waard J, de Souza Caldas PC, Fandinho F, Ramos JP, de Carvalho LD, Campos CED, Lima KVB, da Silva SP, Sharma A, Robledo J, Paez UAH, Duarte RS, da Silva MG, Gomes LL, Vasconcellos SEG, Uwezeye C, de Jong BC, Junqueira-Kipnis AP, Suffys PN"
+    venue: "Infection, Genetics and Evolution 85:104550"
+    doi: "10.1016/j.meegid.2020.104550"
+    pmid: "32920193"
+  - id: lineage1-dst-2021
+    status: published
+    year: "2020"
+    title: "Evaluation of drug susceptibility profile of Mycobacterium tuberculosis Lineage 1 from Brazil based on whole genome sequencing and phenotypic methods"
+    authors: "Guimarães AEDS, Sharma A, Furlaneto IP, Rutaihwa L, Cardoso JF, da Conceição ML, Spinassé LB, Machado E, Lopes ML, Duarte RS, Gagneux S, Suffys PN, Lima KVB, Conceição EC"
+    venue: "Memórias do Instituto Oswaldo Cruz 115:e200520"
+    doi: "10.1590/0074-02760200520"
+    pmid: "33533871"
+    pmcid: "PMC7849176"
+  - id: belem-households-2018
+    status: published
+    year: "2018"
+    title: "Analysis of potential household transmission events of tuberculosis in the city of Belem, Brazil"
+    authors: "Conceição EC, Guimarães AEDS, Lopes ML, Furlaneto IP, Rodrigues YC, da Conceição ML, Barros WA, Cardoso NC, Sharma A, Lima LNGC, Gomes HM, Duarte RS, Frota C, Rutaihwa LK, Gagneux S, Suffys PN, Lima KVB"
+    venue: "Tuberculosis 113:125-129"
+    doi: "10.1016/j.tube.2018.09.011"
+    pmid: "30514494"
+  - id: tb-bioinformatics-book-2025
+    status: book
+    year: "2025"
+    title: "Introdução a computadores e bioinformática aplicada à genômica da tuberculose"
+    authors: "Conceição EC, Sharma A, Marcon DJ, Ribeiro LR, dos Santos DKC, de Jesus HNR, Freitas LEdO, Lima KVB"
+    venue: "Zenodo"
+    doi: "10.5281/zenodo.15526255"
+  - id: abc-cluster-preprint
+    status: preprint
+    year: "2026"
+    title: "ABC-cluster: African Bioinformatics Computing Cluster, a domain-specific platform for research computing in low-resource settings"
+    authors: "Sharma A, Aguilera J, van der Spuy G"
+    venue: "Zenodo"
+    doi: "10.5281/zenodo.23641270"
+  - id: nf-nomad-preprint
+    status: preprint
+    year: "2026"
+    title: "nf-nomad: A Nextflow Executor Plugin for HashiCorp Nomad Enabling Routine Bioinformatics on Heterogeneous Infrastructure"
+    authors: "Sharma A, Aguilera J, De Smet M, Haezebrouck J, Sante T, van der Spuy G"
+    venue: "Zenodo"
+    doi: "10.5281/zenodo.19217564"
+  - id: gut-microbiome-t2dm
+    status: preprint
+    year: "2026"
+    title: "Examining the composition of gut microbiota in a South African population: a comparative study between type 2 diabetes mellitus patients and non-diabetic individuals"
+    authors: "Pheeha SM, Ngom JT, Sharma A, Chale-Matsau B, Nel Van Zyl K, Manda S, Nyasulu PS"
+    venue: "Research Square"
+    doi: "10.21203/rs.3.rs-10781322/v1"
+    preprint_doi: "10.1101/2025.07.16.665184"
+  - id: amniotic-methylome-2025
+    status: preprint
+    year: "2025"
+    title: "Programming of the respiratory epithelium in utero - insights from the amniotic epithelial methylome"
+    authors: "Agudelo-Romero P, Iosifidis T, Lim J, Kresoje N, Hancock DG, Zhang G, Sharma A, Conradie T, Amin M, Karpievitch YV, Silva DT, Bosco A, Prescott SL, LeSouëf PN, Kicic-Starcevich E, Kicic A, Martino DJ, Stick SM"
+    venue: "medRxiv"
+    doi: "10.1101/2025.10.02.25337047"
+  - id: gemibra-platform
+    status: in_preparation
+    title: "Leveraging the State of Whole Genome Sequencing for Precision Public Health in a High-Burden Tuberculosis Setting using the GEMIBRA Platform"
+    intended_venue: "Discover Public Health"
+  - id: delhi-smog-2018
+    status: mentored
+    year: "2018"
+    title: "An Analytical Study to Find the Major Factors Behind the Great Smog of Delhi, 2016: Using Fundamental Data Sciences"
+    authors: "Sharma DK, Bhatt A, Kumar A"
+    venue: "Communications in Computer and Information Science (Springer), 195-207"
+    doi: "10.1007/978-981-10-8527-7_18"
+    notes: "Mentored the work; not a listed author per Crossref, so not rendered."
+
+# Software and datasets with a DOI that are not on ORCID.
+works:
+  - {id: vinotype, type: "dataset", year: "2026", title: "Benchmarking Vinotype: A Nextflow pipeline for large-scale identification of candidate functional variants in heterozygous grapevine genomes", doi: "10.5281/zenodo.23316577"}
+  - {id: everest-nf, type: "software", year: "2025", title: "EVEREST-nf", doi: "10.5281/zenodo.15009962"}
+  - {id: resistotyper-runner, type: "software", year: "2026", title: "mtb-resistotyper-ml: a runner for versioned M. tuberculosis resistance models", doi: "10.5281/zenodo.22705981"}
+  - {id: resistotyper-models, type: "dataset", year: "2026", title: "mtb-resistotyper-ml-models: trained per-drug M. tuberculosis resistance models", doi: "10.5281/zenodo.22705882"}
+  - {id: cryptic-duckdb, type: "dataset", year: "2026", title: "Combined Cryptic Consortium DuckDB Database", doi: "10.5281/zenodo.19947647"}
+  - {id: biotools-audit, type: "software", year: "2026", title: "The state of M. tuberculosis tooling in bio.tools: a registry audit", doi: "10.5281/zenodo.21759744"}
+
+# Which piece of research each output came from. `outputs` takes ids from
+# publications and works; `orcid` takes put_code values from orcid.yaml.
+# All attributions confirmed by Abhinav on 2026-11-27. Move an id to another
+# context to change it.
+research_contexts:
+  - id: phd
+    group: degree
+    title: "Doctoral research, Stellenbosch University"
+    start: "2023-02"
+    end: "present"
+    summary: "Next-generation machine-learning tools for public health surveillance and personalised treatment of individuals with tuberculosis."
+    outputs:
+      - mtbseq-nf
+      - mgit-wgs-review-2025
+      - abc-cluster-preprint
+      - nf-nomad-preprint
+      - resistotyper-runner
+      - resistotyper-models
+      - cryptic-duckdb
+      - biotools-audit
+    orcid: [172825961, 172825727, 172826749, 142059504]
+  - id: msc
+    group: degree
+    title: "Master's research, Liverpool John Moores University"
+    start: "2020-03"
+    end: "2021-02"
+    summary: "Machine learning applied to drug resistance prediction for Mycobacterium tuberculosis using WGS data."
+    outputs:
+      - ml-review-2022
+  - id: genpath-research
+    group: consortium
+    title: "GENPATH Africa"
+    start: "2024-08"
+    end: "present"
+    outputs:
+      - tb-bioinformatics-book-2025
+  - id: reviget
+    group: consortium
+    title: "REVIGET and GEMIBRA, Brazil"
+    start: "2024"
+    end: "present"
+    outputs:
+      - capacity-ten-rules-2026
+      - reviget-protocol-2025
+      - xdr-para
+      - gemibra-platform
+    orcid: [172826259, 172771388]
+  - id: torch-research
+    group: consortium
+    title: "TORCH consortium"
+    start: "2022"
+    end: "2024"
+    summary: "MAGMA pipeline development and maintenance."
+    outputs:
+      - magma-2023
+    orcid: [138167374, 127435583]
+  - id: tki-research
+    group: consortium
+    title: "Telethon Kids Institute"
+    start: "2023-03"
+    end: "2024-07"
+    outputs:
+      - target-methylseq-qc-2025
+      - ten-simple-rules
+      - amniotic-methylome-2025
+      - combat-cf-par1
+      - pseudomonas-phages
+      - everest-nf
+    orcid: [183879774]
+  - id: independent
+    group: independent
+    title: "Independent research and collaborations"
+    outputs:
+      - venezuelense-2026
+      - vinotype
+      - plasmodium-workflows-2026
+      - mac-discordance-2026
+      - legionella-2026
+      - false-bay-2026
+      - choleraseq
+      - limpopo-capacity-2025
+      - cholera-malawi-2025
+      - gut-microbiome-t2dm
+      - amazon-mdr-2024
+      - terrae-2024
+      - cas-lineage3-2023
+      - alcaligenes-2021
+      - brazil-molepi-2021
+      - africanum-2020
+      - lineage1-dst-2021
+      - belem-households-2018
+    orcid: [127435621, 100882807]
+
+presentations:
+  - title: "A Pilot Study for Phylogenetic Assessment of Mycobacterium bovis from Marajó Island, Brazil, based on Whole Genome Sequencing"
+    event: "ALAM congress"
+    year: "2018"
+
+grants_and_awards:
+  - title: "NRF Scholarship for PhD"
+    funder: "National Research Foundation, South Africa"
+    start: "2024"
+    end: "2026"
+  - title: "Oracle Research Cloud Credits"
+    funder: "Oracle"
+    start: "2023"
+    end: "2026"
+  - title: "Google Cloud Research Credits"
+    funder: "Google"
+    start: "2024"
+  - title: "SAMRC registration bursary"
+    funder: "South African Medical Research Council"
+    start: "2023"
+    end: "2024"
+  - title: "Datomic academic usage licence"
+    funder: "Cognitect"
+    start: "2019"
+  - title: "Estonian e-Residency"
+    start: "2019"
+  - title: "Employee of the month"
+    funder: "Fourtek IT Solutions"
+    start: "2017"
+
+certifications:
+  - title: "AWS Certified Machine Learning - Specialty"
+    issuer: "Amazon Web Services"
+  - title: "Artificial Intelligence Nanodegree"
+    issuer: "Udacity"
+    start: "2017"
+    end: "2018"
+  - title: "Engineering Fellow"
+    issuer: "Pesto Tech career accelerator"
+    start: "2019-06"
+    end: "2019-09"
+  - title: "Certificate in Russian language"
+    issuer: "Indira Gandhi National Open University"
+    start: "2018"
+  - title: "Diploma in Chinese language"
+    issuer: "Proflangs Foreign Language Institute"
+    start: "2016"
+  - title: "70+ Coursera courses (data science, algorithms, Scala, genomics, entrepreneurship, Chinese)"
+    issuer: "Coursera"
+    start: "2016"
+    end: "2017"
+    notes: "Individual certificate PDFs are in OneDrive, ResumeVersions/CertificationsAndCourses."
+
+service_and_mentoring:
+  - role: "Technical reviewer (books and author videos, e.g. scikit-learn recipes, advanced Vim)"
+    organisation: "Packt Publications"
+  - role: "Mentor, AI Nanodegree (cohort of 15, 13 completed)"
+    organisation: "Udacity"
+    start: "2019-02"
+  - role: "Weekend faculty, remote lectures"
+    organisation: "International School of Data Science and Artificial Intelligence"
+  - role: "Community mentor, forum moderator, beta tester and course reviewer"
+    organisation: "Coursera"
+    start: "2017-04"
+  - role: "Course translator and reviewer, Brazilian Portuguese"
+    organisation: "Coursera Global Translators Community"
+    start: "2017-08"
+  - role: "Organiser"
+    organisation: "Indian languages meet-up"
+    start: "2017-11"
+    end: "2018-01"
+
+languages:
+  - name: "English"
+  - name: "Hindi"
+  - name: "Portuguese"
+  - name: "Russian"
+    notes: "Writing; listed in some versions only."
+  - name: "German"
+    notes: "Listed in a 2019 version only."
+  - name: "Korean"
+    notes: "Listed in a 2019 version only."
+
+skills:
+  current:
+    cloud: ["AWS", "Azure", "Google Cloud", "Oracle Cloud"]
+    programming: ["Nextflow", "Python", "R", "Clojure(Script)", "PowerShell", "Java"]
+    databases: ["MySQL", "SQLite3", "DuckDB", "Datomic", "Oracle Database"]
+    project_management: ["Clicks", "REDCap"]
+    domains: ["Bioinformatics"]
+  historical:
+    programming: ["TypeScript", "JavaScript", "Groovy", "Bash", "Scala", "F#"]
+    web: ["ReactJS", "NextJS", "NestJS", "Fulcro"]
+    data_science: ["TensorFlow", "Keras", "scikit-learn", "pandas", "Seaborn", "H2O.ai", "spaCy"]
+    infrastructure: ["Docker", "Singularity", "Kubernetes", "SLURM", "conda", "NixOS", "Snakemake"]
+    databases: ["PostgreSQL", "MS SQL", "Neo4j", "MongoDB", "Firebase"]
+
+open_questions:
+  - "choleraseq: older CVs say first author; the published list has Sharma second of 9. Add equal_contribution and asterisks if co-first."
+  - "magma-2023 and xdr-para equal-contribution asterisks come from the old CVs, not from Crossref."
+  - "B.Tech field: Information Technology (most) vs Computer Science (2023 and 2024 docx)."
+  - "One June 2024 slide deck gives the B.Tech as Federal University of Pará; treated as an error."
+  - "MSc end: 2021-02 used; one version says November 2020, another has a 'March 2020 - February 2020' typo."
+  - "GENPATH is employment through Stellenbosch University (confirmed 2026-11-27), merged into one entry. Start 2024-08 is the Stellenbosch date; GENPATH sources only said 2024."
+  - "BioSharp: three different titles and an end date given as 2023 or open; confirm which is current."
+  - "SAMRC bursary years: 2023 vs '2023, 2024'. Oracle credits: 2023-2025 vs 2023-2026 (later used)."
+  - "posts/_metadata.yml carries ORCID iD 0000-0002-7445-6620, which DataCite shows belongs to Emilyn Conceição, not the site owner."
+  - "Telethon Kids: ORCID has 'Research Fellow (Honorary Position)', 2023-03 to 2023-12; this file has 'Senior Data Scientist', 2023-03 to 2024-07."
+  - "Devnagri start: ORCID 2017-08 (overlaps Fourtek) vs 2018-01 here."
+  - "BioSharp end: ORCID 2023-01 vs '2023' here."
+  - "B.Tech end: ORCID 2016-06 vs 2016-07 here."
+  - "Proximity title: ORCID 'Senior Software Engineer' vs 'Senior Full Stack Software Engineer (Consultant)' here."
+  - "gemibra-platform: only a 2024 poster found (10.5281/zenodo.14251018); is the journal paper still planned?"
+  - "ORCID work 98085651 has a broken DOI (10.1590/0074-0276020517); the correct one is 10.1590/0074-02760200517."
+  - "Not on ORCID, add there: 10.1186/s12936-026-06123-4 and 10.3389/fpubh.2025.1668926."

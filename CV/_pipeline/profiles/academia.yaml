@@ -1,0 +1,26 @@
+# Academic, full record (no page limit).
+# single-column style.
+tags: [academia]
+theme: boxed
+subtitle: "Academic Curriculum Vitae"
+links: [website, orcid, github, linkedin]
+# photo: "../../img/photo.jpg"   # relative to this folder; omitted by default
+layout:
+  - columns:
+      widths: [1, 1]
+      left:
+        - section: education
+        - section: grants
+        - section: skills
+        - section: languages
+      right:
+        - section: experience
+          exclude: [sabbatical, peoplemetrix]
+          max_highlights: 2
+          detailed: 5
+  # outputs grouped by the research they came from (cv.yaml research_contexts)
+  - section: research
+    max_authors: 8
+  - section: service
+  - section: certifications
+  - section: network

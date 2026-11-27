@@ -1,0 +1,39 @@
+# Extended: everything recorded in cv.yaml, no page limit.
+tags: [extended, academia, industry]
+theme: classic
+subtitle: "Extended Curriculum Vitae"
+links: [website, orcid, github, linkedin, lattes]
+layout:
+  - section: summary
+  - section: education
+    full: true
+  - section: experience
+    full: true
+    tech: true
+  - section: collaborations
+  - section: grants
+  - section: publications
+    title: "Peer-reviewed publications"
+  - section: publications
+    title: "Books"
+    statuses: [book]
+  - section: publications
+    title: "Preprints"
+    statuses: [preprint]
+  - section: publications
+    title: "In preparation"
+    statuses: [under_review, in_preparation]
+  - section: publications
+    title: "Mentored work (not a listed author)"
+    statuses: [mentored]
+  - section: presentations
+  - section: other_outputs
+    title: "Posters, talks, software and protocols"
+  - section: service
+  - section: certifications
+    full: true
+  - section: skills
+    groups: [current, historical]
+  - section: languages
+    full: true
+  - section: network

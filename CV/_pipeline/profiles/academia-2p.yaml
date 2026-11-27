@@ -1,0 +1,27 @@
+# Academic, 2 pages: selected publications, compact experience.
+tags: [academia]
+theme: boxed
+subtitle: "Academic Curriculum Vitae"
+links: [website, orcid, github, linkedin]
+layout:
+  - columns:
+      widths: [1, 1]
+      left:
+        - section: education
+        - section: grants
+        - section: skills
+        - section: languages
+      right:
+        - section: experience
+          exclude: [sabbatical, peoplemetrix]
+          max_highlights: 2
+          detailed: 4
+  # outputs grouped by the research they came from (cv.yaml research_contexts)
+  - section: research
+    max_authors: 3
+    brief: true
+    short_links: true
+    kinds: [published, book, preprint]
+    # the full set is in academia-3p
+    selected: [mtbseq-nf, abc-cluster-preprint, nf-nomad-preprint, ml-review-2022, tb-bioinformatics-book-2025, capacity-ten-rules-2026, xdr-para, magma-2023, target-methylseq-qc-2025, ten-simple-rules, venezuelense-2026, choleraseq, plasmodium-workflows-2026, cholera-malawi-2025]
+  - section: service

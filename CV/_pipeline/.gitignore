@@ -1,0 +1,10 @@
+# generated
+cv.qmd
+out/
+compiled/
+.quarto/
+
+/.quarto/
+**/*.quarto_ipynb
+profiles/compiled/
+assets/

@@ -33,8 +33,38 @@ image: img/abhi-ghibli.jpeg
 comments: false
 ---
 
-<script type='application/ld+json'>
-{"@context":"http://www.schema.org","@type":"person","name":"Abhinav Sharma","jobTitle":"","height":" inches","gender":"male","description":"Abhinav Sharma is a ...","url":"https://chrisvoncsefalvay.com","image":"https://chrisvoncsefalvay.com/img/IMG_5986.jpeg","address":{"@type":"PostalAddress","addressLocality":"Denver","addressRegion":"CO","postalCode":"80204","addressCountry":"United States"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"University of Oxford","sameAs":"https://en.wikipedia.org/wiki/University_of_Oxford"},{"@type":"CollegeOrUniversity","name":"Cardiff University","sameAs":"https://en.wikipedia.org/wiki/Cardiff_University"}],"worksFor":[{"@type":"Organization","name":"HCLTech"}],"birthDate":"1986-07-15","birthPlace":"Budapest, Hungary","memberOf":[{"@type":"Organization","name":"Royal Society for Public Health"},{"@type":"Organization","name":"TOPRA"},{"@type":"Organization","name":"IEEE"}],"nationality":[{"@type":"Country","name":"India"}]}
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Person",
+ "name": "Abhinav Sharma",
+ "url": "https://abhi18av.com",
+ "image": "https://abhi18av.com/img/abhi-ghibli.jpeg",
+ "jobTitle": "PhD Candidate, Bioinformatics",
+ "affiliation": {
+  "@type": "CollegeOrUniversity",
+  "name": "Stellenbosch University"
+ },
+ "alumniOf": [
+  {
+   "@type": "CollegeOrUniversity",
+   "name": "Delhi Technological University"
+  },
+  {
+   "@type": "CollegeOrUniversity",
+   "name": "International Institute of Information Technology, Bangalore"
+  },
+  {
+   "@type": "CollegeOrUniversity",
+   "name": "Liverpool John Moores University"
+  }
+ ],
+ "sameAs": [
+  "https://orcid.org/0000-0002-6402-6993",
+  "https://github.com/abhi18av",
+  "https://www.linkedin.com/in/abhi18av/"
+ ]
+}
 </script>
 
 <div style="text-align: justify">
@@ -43,7 +73,7 @@ comments: false
 
 Hi, I’m Abhinav Sharma — a data scientist by training, a bioinformatician by passion 🔬, and someone who spends a suspicious amount of time thinking about bacteria most people can’t even pronounce 😄.
 
-I graduated in Computer Science from the Delhi Technological University (DTU) in 2016 🎓, earned my master’s in Data Science from the IIIT-B in 2021 🦠, and currently pursuing my PhD in Bioinformatics at the University of Stellenbosch (SU) since 2023 📘.
+I graduated in Computer Science from the Delhi Technological University (DTU) in 2016 🎓, completed a post-graduate diploma in Data Science at IIIT-B in 2020 and a master’s in Data Science at Liverpool John Moores University in 2021 🦠, and currently pursuing my PhD in Bioinformatics at the University of Stellenbosch (SU) since 2023 📘.
 
 ## Curriculum Vitae
 You can view my CV [here](CV/cv-eng/).
