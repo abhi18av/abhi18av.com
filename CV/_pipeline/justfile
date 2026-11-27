@@ -1,0 +1,24 @@
+# CV pipeline: ../_data/*.yaml -> Pollen (cv.qmd.pp) -> cv.qmd -> Quarto -> PDF and DOCX
+
+default: build
+
+# one-time: install the Pollen and YAML Racket packages
+setup:
+    raco pkg install --auto --skip-installed pollen yaml
+
+# run Pollen only; the cache is reset because it does not track the YAML files
+markdown:
+    raco pollen reset . >/dev/null
+    raco pollen render cv.qmd.pp
+
+pdf: markdown
+    quarto render cv.qmd --to typst
+
+docx: markdown
+    quarto render cv.qmd --to docx
+
+build: markdown
+    quarto render cv.qmd
+
+clean:
+    rm -rf cv.qmd out compiled .quarto
